@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        @media (max-width: 768px){
+            header{
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .search{
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .animes{
+                display: flex !important; 
+                flex-direction: column; 
+                
+            }
+        }
+
+        @media (max-width:480px){
+            h1{
+                font-size: 20px;
+                text-align: center;
+            }
+            select, button {width: 100%;}
+            .animes{
+                grid-template-columns: 1fr;
+            }
+            
+        }
+    </style>
+</head>
+<body style="background-color: darkblue;color: white;">
+    <header style="display: flex; align-items: center; justify-content: space-between;padding: 20px;">
+        <h1>Anime</h1>
+        <div class="search" style="display: flex; gap: 20px;">
+            <input type="text" style="width: 1000px;height: 40px; border-radius: 10px; border: none; padding: 10px;" placeholder="Search anime">
+            <button class="search" style="width: 70px; border: none; border-radius: 10px;">Search</button>
+            <select style="width: 70px;border: none; border-radius: 10px;">
+                <option value="">Fantasy</option>
+                <option value="">Harem</option>
+                <option value="">Romance</option>
+                <option value="">Sport</option>
+
+            </select>
+            <button style="width: 70px;border: none; border-radius: 10px;" class="fv">Favourites</button>
+        </div>
+
+    </header>
+    <section style="display: flex; justify-content: center;align-items: center;">
+        <br>
+        <div class="animes" style="display: grid; grid-template-columns: repeat(4,1fr); align-items:center;justify-content: center;margin-inline: auto;">
+            <div class="anime">
+                <img src="" alt="">
+                <p>Anime name</p>
+            </div>
+        </div>
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>
